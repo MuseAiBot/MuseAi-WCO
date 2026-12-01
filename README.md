@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-WCO&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-WCO banner" />
+# MuseAi-WCO
+> Piracy Site Tracker — Offline Public Map + Private Research Tier This package is a local, file-based research tracker compiled from the supplied brief. It separates a private research CSV from a redacted public CSV and provides an offline public map
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 ![MuseAi](docs/header.png)
 
 # Muse AI by Meta Watches Cartoons Online (MuseAi-WCO)
