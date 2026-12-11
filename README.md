@@ -1,4 +1,7 @@
 <div align="center">
+
+![MuseAi-WCO](assets/hero.svg)
+
 # MuseAi-WCO
 > Piracy Site Tracker — Offline Public Map + Private Research Tier This package is a local, file-based research tracker compiled from the supplied brief. It separates a private research CSV from a redacted public CSV and provides an offline public map
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
