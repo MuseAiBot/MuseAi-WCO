@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-WCO, please cite it as below."
+type: software
+title: MuseAi-WCO
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Piracy Site Tracker — Offline Public Map + Private Research Tier This package is a local, file-based research tracker compiled from the supplied brief. It separates a private research CSV from a redacted public CSV and provides an offline public map"
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-WCO"
+url: "https://museaibot.github.io/MuseAi-WCO/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
